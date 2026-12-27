@@ -3,7 +3,9 @@
 <a href="https://github.com/drylikov/Gatsby_plugin_web_vitals/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Gatsby_plugin_web_vitals/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 
-Gatsby plugin for sending Core Web Vitals metrics (`CLS`, `FID`, `FCP`, `LCP`, `TTFB`) to Google Analytics.
+
+Gatsby plugin for sending [Core Web Vitals](https://web.dev/articles/vitals) metrics (`CLS`, `FID`, `FCP`, `LCP`, `TTFB`) to Google Analytics.
+
 
 > **Note:** This plugin targets `web-vitals@^0.2.1` and sends events to the legacy Google Analytics Measurement Protocol (`https://www.google-analytics.com/collect?v=1`).
 
