@@ -1,5 +1,9 @@
 # Gatsby plugin WEB vitals
 
+
+
+
+
 > Web Vitals is an initiative by Google to provide unified guidance for quality signals that are essential to delivering a great user experience on the web.
 
 This plugin sends Web Vitals metrics to Google Analytics.
@@ -37,3 +41,8 @@ or
 ---
 
 Plugin based on [`nuxt-vitals`](https://github.com/daliborgogic/nuxt-vitals).
+
+
+## License
+
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
