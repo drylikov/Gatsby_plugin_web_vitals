@@ -1,8 +1,24 @@
 import { getCLS, getFID, getLCP, getTTFB, getFCP } from "web-vitals";
 
 const KEY = "ga:user";
-const UID = (localStorage[KEY] =
-  localStorage[KEY] || Math.random() + "." + Math.random());
+
+function getClientId() {
+  const fallback = `${Math.random()}.${Math.random()}`;
+  if (typeof window === "undefined") {
+    return fallback;
+  }
+
+  try {
+    const existing = window.localStorage.getItem(KEY);
+    if (existing) {
+      return existing;
+    }
+    window.localStorage.setItem(KEY, fallback);
+    return fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 function onError(err) {
   console.error("[Gatsby_plugin_web_vitals]", err); // eslint-disable-line no-console
@@ -13,10 +29,9 @@ function onDebug(label, payload) {
 }
 
 function encode(obj) {
-  let k;
   let str = "https://www.google-analytics.com/collect?v=1";
-  for (k in obj) {
-    if (obj[k]) {
+  for (const k in obj) {
+    if (obj[k] !== undefined && obj[k] !== null && obj[k] !== "") {
       str += `&${k}=${encodeURIComponent(obj[k])}`;
     }
   }
@@ -35,25 +50,30 @@ function sendToAnalytics(metric, options) {
     ea: name,
     el: id,
     // Google Analytics metrics must be integers, so the value is rounded.
-    ev: parseInt(delta),
-    dl: location.href,
-    dp: location.pathname,
+    ev: Math.round(name === "CLS" ? delta * 1000 : delta),
+    dl: window.location.href,
+    dp: window.location.pathname,
     ni: true,
   };
 
   // Calculate the request time by subtracting from TTFB
   // everything that happened prior to the request starting.
-  if (name === "TTFB") {
-    opts.ev = parseInt(delta - entries[0].requestStart);
+  if (name === "TTFB" && entries && entries[0] && entries[0].requestStart) {
+    opts.ev = Math.round(delta - entries[0].requestStart);
   }
 
-  const args = { tid: options.trackingId, cid: UID, ...opts };
-  const obj = { t: "event", ...args, ...opts, z: Date.now() };
+  const obj = {
+    t: "event",
+    tid: options.trackingId,
+    cid: getClientId(),
+    ...opts,
+    z: Date.now(),
+  };
   const url = encode(obj);
 
   if (options.debug) {
     onDebug(name, JSON.stringify(obj, null, 2));
-    onDebug(name + " URL", url);
+    onDebug(`${name} URL`, url);
   }
 
   if (navigator.sendBeacon) {
