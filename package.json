@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bejamas/gatsby-plugin-web-vitals.git"
+    "url": "git+https://github.com/drylikov/gatsby_plugin_web_vitals.git"
   },
-  "author": "Thom Krupa <thom@bejamas.io>",
+  "author": "Denis Rylikov <>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bejamas/gatsby-plugin-web-vitals/issues"
+    "url": "https://github.com/drylikov/gatsby_plugin_web_vitals/issues"
   },
-  "homepage": "https://github.com/bejamas/gatsby-plugin-web-vitals#readme",
+  "homepage": "https://github.com/drylikov/gatsby_plugin_web_vitals#readme",
   "dependencies": {
     "@babel/runtime": "^7.9.6",
     "web-vitals": "^0.2.1"
