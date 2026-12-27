@@ -1,6 +1,6 @@
-# Gatsby_plugin_web_vitals
+# Gatsby plugin WEB vitals
 
-> [Web Vitals](https://web.dev/vitals/) is an initiative by Google to provide unified guidance for quality signals that are essential to delivering a great user experience on the web.
+> Web Vitals is an initiative by Google to provide unified guidance for quality signals that are essential to delivering a great user experience on the web.
 
 This plugin sends Web Vitals metrics to Google Analytics.
 
