@@ -5,7 +5,7 @@ const UID = (localStorage[KEY] =
   localStorage[KEY] || Math.random() + "." + Math.random());
 
 function onError(err) {
-  console.error("[gatsby-plugin-web-vitals]", err); // eslint-disable-line no-console
+  console.error("[Gatsby_plugin_web_vitals]", err); // eslint-disable-line no-console
 }
 
 function onDebug(label, payload) {
