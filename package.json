@@ -1,7 +1,7 @@
 {
-  "name": "gatsby-plugin-web-vitals",
+  "name": "Пatsby_plugin_web_vitals",
   "version": "1.0.3",
-  "description": "",
+  "description": "Gatsby plugin for sending Core Web Vitals metrics to Google Analytics.",
   "main": "index.js",
   "scripts": {
     "build": "babel src --out-dir . --ignore \"**/__tests__\"",
@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/drylikov/gatsby_plugin_web_vitals.git"
+    "url": "git+https://github.com/drylikov/Gatsby_plugin_web_vitals.git"
   },
-  "author": "Denis Rylikov <>",
+  "author": "Denis Rylikov <denis.rylikov@protonmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/drylikov/gatsby_plugin_web_vitals/issues"
+    "url": "https://github.com/drylikov/Gatsby_plugin_web_vitals/issues"
   },
-  "homepage": "https://github.com/drylikov/gatsby_plugin_web_vitals#readme",
+  "homepage": "https://github.com/drylikov/Gatsby_plugin_web_vitals#readme",
   "dependencies": {
     "@babel/runtime": "^7.9.6",
     "web-vitals": "^0.2.1"
