@@ -1,4 +1,4 @@
-# Gatsby plugin Web Vitals
+# Gatsby plugin Web vitals
 
 <a href="https://github.com/drylikov/Gatsby_plugin_web_vitals/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Gatsby_plugin_web_vitals/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
